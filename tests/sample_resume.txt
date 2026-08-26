@@ -1,0 +1,8 @@
+Jane Candidate
+candidate@example.com
++1 555 111 2222
+Boston, MA
+Education: B.S. in Computer Science, University of Massachusetts, 2022
+Skills: Python, SQL, FastAPI, Docker, AWS, React
+Experience: Software Engineer Intern at Acme Labs
+Projects: Built a dashboard for product analytics using Python and SQL
